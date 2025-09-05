@@ -1,0 +1,7 @@
+{
+  "name": "Nano Banana Imager",
+  "description": "An application to generate images using the Nano Banana model. Users can take a photo, and the AI will edit it based on a pre-configured reference image and prompt, for example, making the person in the photo appear to hold a specific card.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
